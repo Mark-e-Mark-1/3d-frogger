@@ -9,11 +9,16 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@types/three": "^0.183.1",
-    "typescript": "~5.9.3",
-    "vite": "^7.2.4"
+    "@types/three": "^0.185.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.6"
   },
   "dependencies": {
-    "three": "^0.183.1"
+    "three": "^0.185.1"
+  },
+  "overrides": {
+    "nanoid": "3.3.18",
+    "postcss": "8.5.23",
+    "source-map-js": "1.2.2"
   }
 }
